@@ -1,0 +1,757 @@
+{
+  "generatedAt": "2026-12-10T10:56:53+00:00",
+  "source": "https://www.sakttechnologiesindia.com/",
+  "method": "robots.txt checked; sitemap.xml + recursive same-site link discovery; 1.5 s between page requests; no login, forms or anti-bot bypass. Disallowed robots.txt paths were not requested.",
+  "platformNote": "The original site is a TradeIndia-hosted catalogue (Infocom Network Pvt Ltd); product images are served from cpimg.tistatic.com.",
+  "totals": {
+    "pagesCrawled": 60,
+    "categoriesDiscovered": 18,
+    "categoriesWithOwnListingPage": 12,
+    "productPagesDiscovered": 44,
+    "productsExtracted": 44,
+    "imagesDownloaded": 47,
+    "imagesReusedDuplicate": 2,
+    "imagesFailed": 0
+  },
+  "productsMissingDescription": [],
+  "productsWithShortDescriptionUnder300Chars": [
+    "SAKT DOUBLE DOOR SAFE 6'"
+  ],
+  "productsMissingImages": [],
+  "productsMissingSpecifications": [
+    "SAKT DOUBLE DOOR SAFE 6'"
+  ],
+  "productsMissingTradeInformation": [
+    "SAKT DOUBLE DOOR SAFE 6'",
+    "PALLETS TRUCK",
+    "Fire Hydrants",
+    "HOUSE PIPE"
+  ],
+  "productsMissingFaqs": [
+    "SAKT STRONG ROOM DOOR",
+    "Industrial Strong Room Door",
+    "SAKT DOUBLE DOOR SAFE 6'",
+    "Super Market Trolley",
+    "Stainless Steel Dual Dustbin"
+  ],
+  "duplicateProductUrls": {
+    "inSitemap": [
+      "https://www.sakttechnologiesindia.com/digital-signage-stand-10890184.html",
+      "https://www.sakttechnologiesindia.com/eas-magnetic-detacher-10890173.html",
+      "https://www.sakttechnologiesindia.com/fire-smoke-detector-10890172.html",
+      "https://www.sakttechnologiesindia.com/hand-held-metal-detector-8315214.html",
+      "https://www.sakttechnologiesindia.com/industrial-rf-deactivator-8315217.html",
+      "https://www.sakttechnologiesindia.com/supermarket-platform-trolley-8315213.html"
+    ],
+    "note": "Duplicates were crawled once."
+  },
+  "failedProductUrls": [],
+  "failedPages": [],
+  "imagesDownloaded": [
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315217/b/4/Industrial-RF-Deactivator.jpg",
+      "product": "Industrial RF Deactivator",
+      "status": "downloaded",
+      "localPath": "/products/rf-deactivator/industrial-rf-deactivator.jpg",
+      "bytes": 84784,
+      "width": 500,
+      "height": 500,
+      "sha256": "c1dde7b49de1e7266a8240279b0e325c44e9742df5e589b930fbad46cafda48f"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315214/b/4/Hand-Held-Metal-Detector.jpg",
+      "product": "Hand Held Metal Detector",
+      "status": "downloaded",
+      "localPath": "/products/metal-detector/hand-held-metal-detector.jpg",
+      "bytes": 38505,
+      "width": 500,
+      "height": 500,
+      "sha256": "086da3ceee2355e0214b4c06bfd7b498aa4e7e13a2065b61ef5f81d255a24af0"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315213/b/5/Supermarket-Platform-Trolley.jpg",
+      "product": "Supermarket Platform Trolley",
+      "status": "downloaded",
+      "localPath": "/products/shopping-trolley/supermarket-platform-trolley.jpg",
+      "bytes": 67122,
+      "width": 500,
+      "height": 500,
+      "sha256": "eae41fa7bb5e82e1a2c83587e59e3a5870b83e2d235b03bcd65bbedb2246669e"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10890172/b/4/Fire-Smoke-Detector..jpg",
+      "product": "Fire Smoke Detector",
+      "status": "downloaded",
+      "localPath": "/products/smoke-detector/fire-smoke-detector.jpg",
+      "bytes": 38685,
+      "width": 500,
+      "height": 500,
+      "sha256": "96166a71e285a95ae20aa8aab982769c1ea98cef8bebb6b0bbfb3c3f5860d6c3"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10890184/b/4/Digital-Signage-Stand..jpg",
+      "product": "Digital Signage Stand",
+      "status": "downloaded",
+      "localPath": "/products/digital-signage/digital-signage-stand.jpg",
+      "bytes": 90164,
+      "width": 500,
+      "height": 500,
+      "sha256": "11471d01ed4057164897c5c160793adabf61baa875e3f78d4cc076cd7c9453c1"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10890173/b/4/Eas-Magnetic-Detacher..jpg",
+      "product": "Eas Magnetic Detacher",
+      "status": "downloaded",
+      "localPath": "/products/tag-detacher/eas-magnetic-detacher.jpg",
+      "bytes": 71984,
+      "width": 500,
+      "height": 500,
+      "sha256": "816692e6c3f97bd8ded41455b2e6412b721f1dd67bf5182ce5a37dd82325c236"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315196/b/4/AM-EAS-System.jpg",
+      "product": "AM EAS System",
+      "status": "downloaded",
+      "localPath": "/products/eas-system/am-eas-system.jpg",
+      "bytes": 20698,
+      "width": 500,
+      "height": 500,
+      "sha256": "c322938c975a6a95637919fd4359112a26ee5122b3f28b6527bdc6d882ed4bdf"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315197/b/4/Industrial-EAS-System.jpg",
+      "product": "Industrial EAS System",
+      "status": "downloaded",
+      "localPath": "/products/eas-system/industrial-eas-system.jpg",
+      "bytes": 23386,
+      "width": 500,
+      "height": 500,
+      "sha256": "f086468901c4ac6ccc66e3918200931f7b6832ba7a7d2ef3fa1e691c0c8c714e"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315198/b/4/Mart-EAS-System.jpg",
+      "product": "Mart EAS System",
+      "status": "downloaded",
+      "localPath": "/products/eas-system/mart-eas-system.jpg",
+      "bytes": 16208,
+      "width": 500,
+      "height": 500,
+      "sha256": "ab35f64979567d21d787a02200c3c0b75ec3075ee4d7dfc7d07f268d090c25c3"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10957818/b/4/AUTOMATED-STACKER.jpeg",
+      "product": "AUTOMATED STACKER",
+      "status": "downloaded",
+      "localPath": "/products/plastic-pallet-crate/automated-stacker.jpg",
+      "bytes": 45713,
+      "width": 1000,
+      "height": 1000,
+      "sha256": "42ebf67d79f823009b9046f7c9d57e42afb070879a1736283baff2fbf1aabbf9"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10938460/b/4/WOODEN-PALLETS.jpeg",
+      "product": "WOODEN PALLETS",
+      "status": "downloaded",
+      "localPath": "/products/plastic-pallet-crate/wooden-pallets.jpg",
+      "bytes": 62761,
+      "width": 988,
+      "height": 827,
+      "sha256": "4f45e79a695761354949ca58184c2d6eef9b13e4794325f95b6a29356c02845e"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315199/b/5/Industrial-Plastic-Pallet.jpg",
+      "product": "Industrial Plastic Pallet",
+      "status": "downloaded",
+      "localPath": "/products/plastic-pallet-crate/industrial-plastic-pallet.jpg",
+      "bytes": 149236,
+      "width": 500,
+      "height": 500,
+      "sha256": "84dd6d829a3419b9feb8688bc0f3f80837b3becec2c28a5e2f57c3a0b9bad2f7"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10933873/b/4/PALLETS-TRUCK.jpeg",
+      "product": "PALLETS TRUCK",
+      "status": "downloaded",
+      "localPath": "/products/plastic-pallet-crate/pallets-truck.jpg",
+      "bytes": 77955,
+      "width": 1000,
+      "height": 1000,
+      "sha256": "df5ac15a5ba90fe201989b7fd3b7ff7bf382e10fe9b6a9820244bc5774610aff"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10890001/b/4/Jumbo-storage-crate.jpg",
+      "product": "Jumbo storage crate",
+      "status": "downloaded",
+      "localPath": "/products/plastic-pallet-crate/jumbo-crate.jpg",
+      "bytes": 52443,
+      "width": 500,
+      "height": 500,
+      "sha256": "1b980ec90bda6b4dcd608fc1fe98970c80216d894f6dc4b2641668074d185581"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/12332730/b/4/extra-12332730.jpg",
+      "product": "Jumbo storage crate",
+      "status": "downloaded",
+      "localPath": "/products/plastic-pallet-crate/jumbo-crate-2.jpg",
+      "bytes": 60966,
+      "width": 1000,
+      "height": 1000,
+      "sha256": "229c2ad4ee369b4796d7d534991287d93f12e2e65f27752cd9232db1567dfc10"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/12332731/b/4/extra-12332731.jpg",
+      "product": "Jumbo storage crate",
+      "status": "downloaded",
+      "localPath": "/products/plastic-pallet-crate/jumbo-crate-3.jpg",
+      "bytes": 41406,
+      "width": 1000,
+      "height": 770,
+      "sha256": "f92baea979a355e6b1f2ce2e8fc104e06eed17807afd52fe4dfdd78374531681"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/12332732/b/4/extra-12332732.jpg",
+      "product": "Jumbo storage crate",
+      "status": "duplicate-reused",
+      "localPath": "/products/plastic-pallet-crate/jumbo-crate-2.jpg"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/12332733/b/4/extra-12332733.jpg",
+      "product": "Jumbo storage crate",
+      "status": "downloaded",
+      "localPath": "/products/plastic-pallet-crate/jumbo-crate-5.jpg",
+      "bytes": 36016,
+      "width": 1000,
+      "height": 1000,
+      "sha256": "bede435fefcdf65d0baa051793b61a0f0761944a96861667f83dcc7de0873cb8"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/12332734/b/4/extra-12332734.jpg",
+      "product": "Jumbo storage crate",
+      "status": "duplicate-reused",
+      "localPath": "/products/plastic-pallet-crate/jumbo-crate-2.jpg"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315202/b/5/120-Ltr-Nilkamal-Dustbin.jpg",
+      "product": "120 Ltr Nilkamal Dustbin",
+      "status": "downloaded",
+      "localPath": "/products/plastic-dustbin/120-ltr-nilkamal-dustbin.jpg",
+      "bytes": 71685,
+      "width": 500,
+      "height": 500,
+      "sha256": "452b73700ce86e4aa962752bca62ffa315ecfdde4d96bc2ce7b2e898de194c3f"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315200/b/4/Plastic-Yellow-Dustbins.jpg",
+      "product": "Plastic Yellow Dustbins",
+      "status": "downloaded",
+      "localPath": "/products/plastic-dustbin/plastic-yellow-dustbins.jpg",
+      "bytes": 90666,
+      "width": 500,
+      "height": 500,
+      "sha256": "41bb3b34fc132a73cfeb81ed44dc2d423f2937c97ae01cc0b05996c7f88f984e"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315201/b/4/Portable-Plastic-Dustbin.jpg",
+      "product": "Portable Plastic Dustbin",
+      "status": "downloaded",
+      "localPath": "/products/plastic-dustbin/portable-plastic-dustbin.jpg",
+      "bytes": 54921,
+      "width": 500,
+      "height": 500,
+      "sha256": "1601042f5b6000eaf2af52f3821da84c3f7ac3d39f76ef41b93298144452a96f"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315205/b/4/AM-Tag.jpg",
+      "product": "AM Tag",
+      "status": "downloaded",
+      "localPath": "/products/security-tags/am-tag.jpg",
+      "bytes": 34750,
+      "width": 500,
+      "height": 500,
+      "sha256": "979f70d629b5cd2e8517a1dc6ee5889de916ef420feceb154f01a8b55207e4d3"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315209/b/4/Rfid-Tag.jpg",
+      "product": "Rfid Tag",
+      "status": "downloaded",
+      "localPath": "/products/security-tags/rfid-tag.jpg",
+      "bytes": 97765,
+      "width": 500,
+      "height": 500,
+      "sha256": "8209396de56c9d9430ad94c5d5c9bb84ad3ce8a54754b9129fc582d02fb71e08"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315207/b/4/RF-Hard-Tag.jpg",
+      "product": "RF Hard Tag",
+      "status": "downloaded",
+      "localPath": "/products/security-tags/rf-hard-tag.jpg",
+      "bytes": 57998,
+      "width": 500,
+      "height": 500,
+      "sha256": "51e45f2aace41845bbfc59537929f36eac02587436816f4e66d518fa9c383233"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315208/b/4/Rf-Hard-Detacher-Tag.jpg",
+      "product": "Rf Hard Detacher Tag",
+      "status": "downloaded",
+      "localPath": "/products/security-tags/rf-hard-detacher-tag.jpg",
+      "bytes": 86632,
+      "width": 500,
+      "height": 500,
+      "sha256": "61499f7b7a9db61f897121954ec4fa9d327a79df1f8d1ef6e3aa9f2907305575"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315206/b/4/Acoustic-Pencil-Tag.jpg",
+      "product": "Acoustic Pencil Tag",
+      "status": "downloaded",
+      "localPath": "/products/security-tags/acoustic-pencil-tag.jpg",
+      "bytes": 34750,
+      "width": 500,
+      "height": 500,
+      "sha256": "a87d33f5845bdcbf6b19c59aba6b9546d6731d6257c447c7c8f5bcf2e34f8cd9"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315211/b/4/Metal-Strong-Room-Door.jpg",
+      "product": "Metal Strong Room Door",
+      "status": "downloaded",
+      "localPath": "/products/strong-room-door/metal-strong-room-door.jpg",
+      "bytes": 103678,
+      "width": 500,
+      "height": 500,
+      "sha256": "7bf524d52db84417136f991dac534e3f44d4e6371ee343d1d0f49a153b0131e5"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315210/b/4/Industrial-Strong-Room-Door.jpg",
+      "product": "Industrial Strong Room Door",
+      "status": "downloaded",
+      "localPath": "/products/strong-room-door/industrial-strong-room-door.jpg",
+      "bytes": 52141,
+      "width": 500,
+      "height": 500,
+      "sha256": "12b9bf470730ef10b5043bdc075178639e3bb4915ba993247c70bf12dfac33b8"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10958150/b/4/SAKT-STRONG-ROOM-DOOR-WITH-GRILL.jpeg",
+      "product": "SAKT STRONG ROOM DOOR WITH GRILL",
+      "status": "downloaded",
+      "localPath": "/products/strong-room-door/sakt-strong-room-door-with-grill.jpg",
+      "bytes": 51180,
+      "width": 965,
+      "height": 844,
+      "sha256": "3463607dbf0f6efe832f23390d75e36e28daba7f3fe37dbb2a72ed330fe8c1b1"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10958226/b/4/FIRE-FIGHTER-BALL.jpeg",
+      "product": "FIRE FIGHTER BALL",
+      "status": "downloaded",
+      "localPath": "/products/fire-extinguisher/fire-fighter-ball.jpg",
+      "bytes": 73600,
+      "width": 1000,
+      "height": 1000,
+      "sha256": "e6c22e43e732c0d8630305be25dfbe312a7941a7aaf7c3ac061223034b1a5d32"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315212/b/4/Powder-Type-Fire-Extinguisher.jpg",
+      "product": "Powder Type Fire Extinguisher",
+      "status": "downloaded",
+      "localPath": "/products/fire-extinguisher/powder-type-fire-extinguisher.jpg",
+      "bytes": 70183,
+      "width": 500,
+      "height": 500,
+      "sha256": "0e0bca1d210aa4c65ba676b397ab244ad75c702aab73c3f29c96dc5dd9e4011d"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/12585204/b/4/HOUSE-PIPE.jpeg",
+      "product": "HOUSE PIPE",
+      "status": "downloaded",
+      "localPath": "/products/fire-extinguisher/house-pipe.jpg",
+      "bytes": 38672,
+      "width": 500,
+      "height": 500,
+      "sha256": "8b9760d78f9d269e8373850e80cff7562fb173eae14d1740c4ba74c449151562"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/12585029/b/4/Fire-Hydrants.jpeg",
+      "product": "Fire Hydrants",
+      "status": "downloaded",
+      "localPath": "/products/fire-extinguisher/fire-hydrants.jpg",
+      "bytes": 68377,
+      "width": 1000,
+      "height": 1000,
+      "sha256": "0b223ec41b2926fd5b43ef4c5e1997dbd3226d2a276cb2d6c121f46a2a19c3be"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315215/b/4/Security-Safe-Locker.jpg",
+      "product": "Security Safe Locker",
+      "status": "downloaded",
+      "localPath": "/products/safe-locker/security-safe-locker.jpg",
+      "bytes": 70346,
+      "width": 500,
+      "height": 500,
+      "sha256": "2190bb0df74e2019fcf0c906558f2315d271150437fee507d25f8aee89f90f38"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/12255121/b/4/jewellery-safe-locker.jpeg",
+      "product": "jewellery safe locker",
+      "status": "downloaded",
+      "localPath": "/products/safe-locker/jewellery-safe-locker.jpg",
+      "bytes": 10804,
+      "width": 500,
+      "height": 500,
+      "sha256": "4c6c87bed627514706465123a433241db665c12fcbae944863dc797fc6748bd0"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10958121/b/4/SAKT-STRONG-ROOM-DOOR.jpeg",
+      "product": "SAKT STRONG ROOM DOOR",
+      "status": "downloaded",
+      "localPath": "/products/safe-locker/sakt-strong-room-door.jpg",
+      "bytes": 38787,
+      "width": 540,
+      "height": 720,
+      "sha256": "ab33cf7fae522842abf97be1864d84433434e3d2256fa37266ca85ff29d6e404"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10889964/b/4/Iron-Safe.jpg",
+      "product": "Iron Safe",
+      "status": "downloaded",
+      "localPath": "/products/safe-locker/iron-safe.jpg",
+      "bytes": 31777,
+      "width": 500,
+      "height": 500,
+      "sha256": "86bea17f7d2e2f26b9829049e0e00a427cc478357f2c64a10e52cd58e642ffe8"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10957745/b/4/BAGGAGE-SCANNER.jpeg",
+      "product": "BAGGAGE SCANNER",
+      "status": "downloaded",
+      "localPath": "/products/walk-through-detector/baggage-scanner.jpg",
+      "bytes": 21163,
+      "width": 801,
+      "height": 632,
+      "sha256": "91296f8bc2591b92c568496331899e1147655f00bb963f71f8d4e5c54e9cf446"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315216/b/4/DFMD-Gate-Detector.jpg",
+      "product": "DFMD Gate Detector",
+      "status": "downloaded",
+      "localPath": "/products/walk-through-detector/dfmd-gate-detector.jpg",
+      "bytes": 51538,
+      "width": 500,
+      "height": 500,
+      "sha256": "b313af20534016d582bddf0573501fd5316842eae6449984b23064db6650d332"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315219/b/4/Shopping-Basket.jpg",
+      "product": "Shopping Basket",
+      "status": "downloaded",
+      "localPath": "/products/plastic-basket/shopping-basket.jpg",
+      "bytes": 97467,
+      "width": 500,
+      "height": 500,
+      "sha256": "7b6a5b219b9a199e57513ecc6b9937d17334e42a4d1afda2f01536d61cac5af6"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315220/b/5/Super-Market-Plastic-Shopping-Basket.jpg",
+      "product": "Super Market Plastic Shopping Basket",
+      "status": "downloaded",
+      "localPath": "/products/plastic-basket/super-market-plastic-shopping-basket.jpg",
+      "bytes": 137130,
+      "width": 500,
+      "height": 500,
+      "sha256": "80ca77cf955ca290bada7beebf48ce54e9aba66416e0336cac643efa06a1ca01"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/08315218/b/4/Mall-Plastic-Basket.jpg",
+      "product": "Mall Plastic Basket",
+      "status": "downloaded",
+      "localPath": "/products/plastic-basket/mall-plastic-basket.jpg",
+      "bytes": 175515,
+      "width": 500,
+      "height": 500,
+      "sha256": "e3bd6388c90a98c23d4b819dc65f1c84f716cda197b82e95e5e91910a2219916"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10890161/b/4/Stainless-Steel-Dual-Dustbin..jpg",
+      "product": "Stainless Steel Dual Dustbin",
+      "status": "downloaded",
+      "localPath": "/products/stainless-steel-dustbin/stainless-steel-dual-dustbin.jpg",
+      "bytes": 86300,
+      "width": 500,
+      "height": 500,
+      "sha256": "1be2c11447572e4a567fa25f987189e60de5286eed2c59b0b7544f1d3cda87e2"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10890162/b/4/5-Ltr-Stainless-Steel-Dustbin..jpg",
+      "product": "5 Ltr Stainless Steel Dustbin",
+      "status": "downloaded",
+      "localPath": "/products/stainless-steel-dustbin/5-ltr-stainless-steel-dustbin.jpg",
+      "bytes": 103453,
+      "width": 500,
+      "height": 500,
+      "sha256": "50fcc3220eca45f663b717a497194ad475056a5dd4f74996b71a379e542c2e6d"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10890168/b/4/Platform-Trolley..jpg",
+      "product": "Platform Trolley",
+      "status": "downloaded",
+      "localPath": "/products/stainless-steel-trolley/platform-trolley.jpg",
+      "bytes": 43778,
+      "width": 500,
+      "height": 500,
+      "sha256": "562d8ab69529e85cbc23b7964629031908507585ff16f23c5764dfc33e7ed5bf"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10890169/b/4/Super-Market-Trolley..jpg",
+      "product": "Super Market Trolley",
+      "status": "downloaded",
+      "localPath": "/products/stainless-steel-trolley/super-market-trolley.jpg",
+      "bytes": 28685,
+      "width": 500,
+      "height": 500,
+      "sha256": "3e5d2e611ffaf27647a051c75ce619046a499e6ea2e07342b4e1d420f5de478f"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10890186/b/4/Industrial-Locker-Cabinet..jpg",
+      "product": "Industrial Locker Cabinet",
+      "status": "downloaded",
+      "localPath": "/products/locker-cabinet/industrial-locker-cabinet.jpg",
+      "bytes": 51909,
+      "width": 500,
+      "height": 500,
+      "sha256": "f1cd14068c7f01c08cf5a77c5f149bec791ea83d55c2fa7436be87f432fbb344"
+    },
+    {
+      "sourceUrl": "https://cpimg.tistatic.com/10958193/b/4/SAKT-DOUBLE-DOOR-SAFE-6-.jpeg",
+      "product": "SAKT DOUBLE DOOR SAFE 6'",
+      "status": "downloaded",
+      "localPath": "/products/locker-cabinet/sakt-double-door-safe-6.jpg",
+      "bytes": 91617,
+      "width": 689,
+      "height": 875,
+      "sha256": "36619b779368e4b13c5af5a38848afe72be5b68141e5380e99adef85a988478d"
+    }
+  ],
+  "imagesNotRetrieved": [],
+  "imageUsageRights": {
+    "status": "needs-confirmation",
+    "note": "All images were taken from the company's own TradeIndia catalogue. Confirm SAKT owns or is licensed to reuse each photo (some may be manufacturer/brand photos, e.g. Nilkamal) before publishing."
+  },
+  "categoryIssues": [],
+  "editorialExclusions": [
+    {
+      "product": "Hand Held Metal Detector",
+      "excludedText": "Sure lets break it down. A hand-held metal detector (HHMD) is a portable electronic device used to detect the presence of metal objects. Youve probably seen them used by security personnel at malls, airports, and public events to check for concealed metallic weapons or objects."
+    },
+    {
+      "product": "Hand Held Metal Detector",
+      "excludedText": "Would you like me to suggest models, specifications, or where its used in security SOPs too? Or a quick diagram/explainer image?"
+    },
+    {
+      "product": "Industrial EAS System",
+      "excludedText": "If you have a specific use case or environment in mind (e.g., a factory, warehouse, data center), I can help recommend a suitable EAS system configuration or vendor solution."
+    },
+    {
+      "product": "AUTOMATED STACKER",
+      "excludedText": "Would you like a product-wise comparison, specifications table, or a diagram explaining how it"
+    },
+    {
+      "product": "WOODEN PALLETS",
+      "excludedText": "Would you like a more technical breakdown (like load capacity specs) or a comparison with other pallet types (plastic, metal, composite)? I can help with that too."
+    },
+    {
+      "product": "PALLETS TRUCK",
+      "excludedText": "Sure lets quickly go over what a pallet truck is!"
+    },
+    {
+      "product": "PALLETS TRUCK",
+      "excludedText": "Would you like a diagram, product suggestion, or comparison with forklifts too? I can prep that for you."
+    },
+    {
+      "product": "Metal Strong Room Door",
+      "excludedText": "Would you like a spec sheet, price range, or help identifying the right model based on your location and use case?"
+    },
+    {
+      "product": "FIRE FIGHTER BALL",
+      "excludedText": "Would you like me to suggest a few popular brands or specifications available in India too"
+    },
+    {
+      "product": "DFMD Gate Detector",
+      "excludedText": "Awesome thanks for clarifying!"
+    },
+    {
+      "product": "DFMD Gate Detector",
+      "excludedText": "Would you like a diagram or a deeper technical explanation of how it works inside? I can help with that too."
+    }
+  ],
+  "notExtracted": {
+    "prices": "Prices shown on the original site are stored in products.json (price field) but are not rendered by the redesigned UI, which states specifications and availability are confirmed on enquiry.",
+    "categoriesWithoutListingPage": [
+      "RF Deactivator",
+      "Metal Detector",
+      "Shopping Trolley",
+      "Smoke Detector",
+      "Digital Signage",
+      "Tag Detacher"
+    ]
+  },
+  "manualReview": [
+    {
+      "product": "SAKT STRONG ROOM DOOR",
+      "slug": "sakt-strong-room-door",
+      "originalUrl": "https://www.sakttechnologiesindia.com/sakt-strong-room-door-10958121.html",
+      "reasons": [
+        "no FAQs on original site",
+        "original SEO description is generic",
+        "name casing kept as on original site (\"SAKT STRONG ROOM DOOR\")"
+      ]
+    },
+    {
+      "product": "jewellery safe locker",
+      "slug": "jewellery-safe-locker",
+      "originalUrl": "https://www.sakttechnologiesindia.com/jewellery-safe-locker-12255121.html",
+      "reasons": [
+        "name casing kept as on original site (\"jewellery safe locker\")"
+      ]
+    },
+    {
+      "product": "Industrial Strong Room Door",
+      "slug": "industrial-strong-room-door",
+      "originalUrl": "https://www.sakttechnologiesindia.com/industrial-strong-room-door-8315210.html",
+      "reasons": [
+        "no FAQs on original site",
+        "original SEO description is generic"
+      ]
+    },
+    {
+      "product": "Metal Strong Room Door",
+      "slug": "metal-strong-room-door",
+      "originalUrl": "https://www.sakttechnologiesindia.com/metal-strong-room-door-8315211.html",
+      "reasons": [
+        "chatbot-style text was excluded from the description (see editorialExclusions)"
+      ]
+    },
+    {
+      "product": "SAKT STRONG ROOM DOOR WITH GRILL",
+      "slug": "sakt-strong-room-door-with-grill",
+      "originalUrl": "https://www.sakttechnologiesindia.com/sakt-strong-room-door-with-grill-10958150.html",
+      "reasons": [
+        "name casing kept as on original site (\"SAKT STRONG ROOM DOOR WITH GRILL\")"
+      ]
+    },
+    {
+      "product": "SAKT DOUBLE DOOR SAFE 6'",
+      "slug": "sakt-double-door-safe-6",
+      "originalUrl": "https://www.sakttechnologiesindia.com/sakt-double-door-safe-6--10958193.html",
+      "reasons": [
+        "description missing or very short on original site",
+        "no specifications on original site",
+        "no trade information on original site",
+        "no FAQs on original site",
+        "original SEO description is generic",
+        "name casing kept as on original site (\"SAKT DOUBLE DOOR SAFE 6'\")"
+      ]
+    },
+    {
+      "product": "Hand Held Metal Detector",
+      "slug": "hand-held-metal-detector",
+      "originalUrl": "https://www.sakttechnologiesindia.com/hand-held-metal-detector-8315214.html",
+      "reasons": [
+        "chatbot-style text was excluded from the description (see editorialExclusions)"
+      ]
+    },
+    {
+      "product": "PALLETS TRUCK",
+      "slug": "pallets-truck",
+      "originalUrl": "https://www.sakttechnologiesindia.com/pallets-truck-10933873.html",
+      "reasons": [
+        "no trade information on original site",
+        "chatbot-style text was excluded from the description (see editorialExclusions)",
+        "name casing kept as on original site (\"PALLETS TRUCK\")"
+      ]
+    },
+    {
+      "product": "WOODEN PALLETS",
+      "slug": "wooden-pallets",
+      "originalUrl": "https://www.sakttechnologiesindia.com/wooden-pallets-10938460.html",
+      "reasons": [
+        "chatbot-style text was excluded from the description (see editorialExclusions)",
+        "name casing kept as on original site (\"WOODEN PALLETS\")"
+      ]
+    },
+    {
+      "product": "AUTOMATED STACKER",
+      "slug": "automated-stacker",
+      "originalUrl": "https://www.sakttechnologiesindia.com/automated-stacker-10957818.html",
+      "reasons": [
+        "chatbot-style text was excluded from the description (see editorialExclusions)",
+        "name casing kept as on original site (\"AUTOMATED STACKER\")"
+      ]
+    },
+    {
+      "product": "FIRE FIGHTER BALL",
+      "slug": "fire-fighter-ball",
+      "originalUrl": "https://www.sakttechnologiesindia.com/fire-fighter-ball-10958226.html",
+      "reasons": [
+        "chatbot-style text was excluded from the description (see editorialExclusions)",
+        "name casing kept as on original site (\"FIRE FIGHTER BALL\")"
+      ]
+    },
+    {
+      "product": "Fire Hydrants",
+      "slug": "fire-hydrants",
+      "originalUrl": "https://www.sakttechnologiesindia.com/fire-hydrants-12585029.html",
+      "reasons": [
+        "no trade information on original site"
+      ]
+    },
+    {
+      "product": "HOUSE PIPE",
+      "slug": "house-pipe",
+      "originalUrl": "https://www.sakttechnologiesindia.com/house-pipe-12585204.html",
+      "reasons": [
+        "no trade information on original site",
+        "name casing kept as on original site (\"HOUSE PIPE\")"
+      ]
+    },
+    {
+      "product": "Super Market Trolley",
+      "slug": "super-market-trolley",
+      "originalUrl": "https://www.sakttechnologiesindia.com/super-market-trolley-10890169.html",
+      "reasons": [
+        "no FAQs on original site"
+      ]
+    },
+    {
+      "product": "Stainless Steel Dual Dustbin",
+      "slug": "stainless-steel-dual-dustbin",
+      "originalUrl": "https://www.sakttechnologiesindia.com/stainless-steel-dual-dustbin-10890161.html",
+      "reasons": [
+        "no FAQs on original site"
+      ]
+    },
+    {
+      "product": "Industrial EAS System",
+      "slug": "industrial-eas-system",
+      "originalUrl": "https://www.sakttechnologiesindia.com/industrial-eas-system-8315197.html",
+      "reasons": [
+        "chatbot-style text was excluded from the description (see editorialExclusions)"
+      ]
+    },
+    {
+      "product": "DFMD Gate Detector",
+      "slug": "dfmd-gate-detector",
+      "originalUrl": "https://www.sakttechnologiesindia.com/dfmd-gate-detector-8315216.html",
+      "reasons": [
+        "chatbot-style text was excluded from the description (see editorialExclusions)"
+      ]
+    },
+    {
+      "product": "BAGGAGE SCANNER",
+      "slug": "baggage-scanner",
+      "originalUrl": "https://www.sakttechnologiesindia.com/baggage-scanner-10957745.html",
+      "reasons": [
+        "name casing kept as on original site (\"BAGGAGE SCANNER\")"
+      ]
+    }
+  ]
+}
